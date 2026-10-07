@@ -1246,11 +1246,11 @@ monitor::task::main()
 
    monitor::task::cheap_help_options "monitor::task::usage" "$@"
 
-   local cmd="${1}"
+   local cmd="${1:-list}"
 
    [ $# -ne 0 ] && shift
 
-   case "${cmd:-list}" in
+   case "${cmd}" in
       add|cat|create|edit|kill|list|locate|ps|run|status|test|remove|rm)
          cmd="${cmd/#rm/remove}"
          monitor::task::${cmd} "$@"
