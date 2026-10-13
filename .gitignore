@@ -7,6 +7,7 @@ var/
 publisher-info.sh
 *.sublime-workspace
 *.graffle
+test/10-run-fswatch/create-src-foo-sh-replay.txt
 test/10-run-inotifywait/src/foo.sh
 tests/10-run-inotifywait/src/foo.sh
 .gitignore
